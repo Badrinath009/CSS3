@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+#box1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px;
+    color: red;
+    height: 70px;
+    width: 70px;
+    border-color: black;
+    background-color: blue;
+}
+#box2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: blue;
+    border: solid 2px;
+    height: 70px;
+    width: 70px;
+    border-color: black;
+    background-color: aqua;
+}
+#box3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: yellow;
+    border: solid 2px;
+    height: 70px;
+    width: 70px;
+    border-color: black;
+    background-color: crimson;
+}
+#box4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: chartreuse;
+    border: solid 2px;
+    height: 70px;
+    width: 70px;
+    border-color: black;
+    background-color: black;
+}
+.box{
+    border: 2px solid black;
+    width: 250px;
+    height: 200px;
+    background-color: blueviolet;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.circle{
+    border: 2px solid black;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-top: 40px;
+    margin-left: 40px;
+    background-color: chartreuse;
+}
+.rectangle{
+    border: 2px solid;
+    height: 200px;
+    width: 400px; 
+    margin-top: 20px;
+    margin-left: 40px;
+    background-color: red;
+
+}
+.triangle{
+    height: 0px;
+    width: 0px;
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-bottom: 200px solid greenyellow; 
+    margin-left: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.element{
+    border: 2px solid black;
+    background-color: silver;
+    margin-top: 40px;
+    margin-left: 40px;
+    height: 40px;
+    width: 50px;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
